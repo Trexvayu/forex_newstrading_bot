@@ -1,7 +1,7 @@
 # forex_newstrading_bot
-💹 Forex NewsTrading Bot (MetaTrader 5 + Python)
+ Forex NewsTrading Bot (MetaTrader 5 + Python)
 
-# 💹 Forex NewsTrading Bot (MetaTrader 5 + Python)
+#  Forex NewsTrading Bot (MetaTrader 5 + Python)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![MetaTrader5](https://img.shields.io/badge/MetaTrader5-Automation-orange)
@@ -10,7 +10,7 @@
 
 ---
 
-## 🧠 Overview
+##  Overview
 
 The **Forex NewsTrading Bot** is an **automated trading system** designed to execute breakout trades around major **news events** such as NFP, CPI, or FOMC decisions.
 
@@ -20,18 +20,18 @@ This approach helps traders capture **fast price movements** immediately after h
 
 ---
 
-## ⚙️ Features
+##  Features
 
-✅ Automatically places pending **Buy Stop** and **Sell Stop** orders  
-✅ Activates only at a **predefined timestamp** (perfect for news events)  
-✅ Dynamically calculates entry, TP, and SL levels from live quotes  
-✅ Includes **auto trailing stop** management for active trades  
-✅ Cancels the **opposite pending order** once a trade is triggered  
-✅ Clean, efficient, and **fully automated**
+ Automatically places pending **Buy Stop** and **Sell Stop** orders  
+ Activates only at a **predefined timestamp** (perfect for news events)  
+ Dynamically calculates entry, TP, and SL levels from live quotes  
+ Includes **auto trailing stop** management for active trades  
+ Cancels the **opposite pending order** once a trade is triggered  
+ Clean, efficient, and **fully automated**
 
 ---
 
-## 🧩 How It Works — Step by Step
+##  How It Works — Step by Step
 
 Here’s a walkthrough of what happens inside the code:
 
@@ -96,7 +96,7 @@ When all trades are closed, the bot exits gracefully.
 
 1. Install MetaTrader 5
 Download and install the MetaTrader 5 terminal from:
-👉 https://www.metatrader5.com
+ https://www.metatrader5.com
 Log in with your broker’s demo or live credentials.
 
 2. Install Python Dependencies
@@ -115,7 +115,7 @@ Open the script and update:
 mt5.initialize(login=YOUR_LOGIN, server="YOUR_SERVER", password="YOUR_PASSWORD")
 ```
 
-▶️ How to Run
+ How to Run
 
 1. Ensure MetaTrader 5 is open and connected.
 2. Enable Algorithmic Trading in MT5.
@@ -126,20 +126,20 @@ python forex_newstrading_bot.py
 4. The bot will wait until the defined timestamp and then place orders automatically.
 
 
-🧠 Code Highlights
-🔸 buy_stop() and sell_stop()
+ Code Highlights
+   buy_stop() and sell_stop()
 Functions to place pending buy/sell orders.
 
-🔸 cal_levels()
+  cal_levels()
 Calculates midpoint, high, low, and TP/SL targets from real-time quotes.
 
-🔸 trail()
+  trail()
 Implements the trailing stop mechanism — adjusts SL as price moves.
 
-🔸 close_limit()
+  close_limit()
 Cancels untriggered pending orders after one side is activated.
 
-⚡ Recommended Use Case
+  Recommended Use Case
 Use this bot to automate breakout trades during major news releases, such as:
 Non-Farm Payrolls (NFP)
 Consumer Price Index (CPI)
